@@ -20,11 +20,15 @@ const Header = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-r from-primary to-primary-glow rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-lg">C</span>
+            <div className="w-10 h-10 bg-gradient-to-r from-primary to-primary-glow rounded-full overflow-hidden flex items-center justify-center">
+              <img
+                src="Aasan.jpg"
+                alt="Aasan Academy Logo"
+                className="w-full h-full object-cover"
+              />
             </div>
             <div>
-              <h1 className="text-xl font-bold text-foreground">CUET Academy</h1>
+              <h1 className="text-xl font-bold text-foreground">Aasan Academy</h1>
               <p className="text-xs text-muted-foreground">Excellence in Education</p>
             </div>
           </div>
@@ -44,9 +48,15 @@ const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden md:flex items-center space-x-4">
-            <Button variant="hero" size="lg">
+            <a
+              href="https://wa.me/9572503390"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center text-lg px-8 py-4 rounded-md bg-primary text-white hover:bg-primary/90 transition-colors font-semibold"
+              style={{ textDecoration: "none" }}
+            >
               Join Now
-            </Button>
+            </a>
           </div>
 
           {/* Mobile Menu Button */}

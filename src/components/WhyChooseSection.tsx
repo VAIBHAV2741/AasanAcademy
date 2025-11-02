@@ -17,13 +17,13 @@ const WhyChooseSection = () => {
     {
       icon: Users,
       title: "Small Batch Size",
-      description: "Maximum 15 students per batch ensuring personalized attention and doubt clearing for every student.",
+      description: "Maximum 150 students per batch ensuring personalized attention and doubt clearing for every student.",
       color: "from-blue-500 to-blue-600"
     },
     {
       icon: GraduationCap,
       title: "Expert Faculty",
-      description: "IIT/NIT graduates with 10+ years teaching experience and proven track record in CUET coaching.",
+      description: "Engineering graduates with 5+ years teaching experience and proven track record in CUET, CLAT, Hotel Management coaching.",
       color: "from-primary to-primary-glow"
     },
     {
@@ -47,13 +47,13 @@ const WhyChooseSection = () => {
     {
       icon: Award,
       title: "Proven Results",
-      description: "95% success rate with 500+ students securing top ranks in CUET examinations over the years.",
+      description: "95% success rate with 500+ students securing top ranks in CUET, CLAT, Hotel Management examinations over the years.",
       color: "from-red-500 to-red-600"
     },
     {
       icon: BookOpen,
       title: "Comprehensive Study Material",
-      description: "Updated study materials, practice books, and online resources aligned with latest CUET syllabus.",
+      description: "Updated study materials, practice books, and online resources aligned with latest CUET, CLAT, Hotel Management syllabus.",
       color: "from-teal-500 to-teal-600"
     },
     {
@@ -101,8 +101,8 @@ const WhyChooseSection = () => {
             What Makes Us <span className="text-primary">Different</span>
           </h2>
           
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Discover the unique advantages that set CUET Academy apart from other coaching institutes
+          <p className="text-2xl text-muted-foreground max-w-2xl mx-auto">
+            Discover the unique advantages that set Aasan Academy apart from other coaching institutes
           </p>
         </div>
 
@@ -134,7 +134,7 @@ const WhyChooseSection = () => {
                 Our Proven <span className="text-primary">Teaching Methodology</span>
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Our systematic 4-step approach ensures comprehensive preparation and guaranteed results for CUET aspirants.
+                Our systematic 4-step approach ensures comprehensive preparation and guaranteed results for CUET, CLAT, and Hotel Management aspirants.
               </p>
             </div>
 
@@ -156,7 +156,7 @@ const WhyChooseSection = () => {
           {/* Right - Faculty Image */}
           <div className="relative">
             <img
-              src={expertFacultyImage}
+              src="Banner2.jpg"
               alt="Expert CUET faculty teaching students"
               className="w-full h-auto rounded-2xl shadow-card"
             />
@@ -166,11 +166,11 @@ const WhyChooseSection = () => {
             <div className="absolute bottom-6 left-6 right-6 text-white">
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <p className="text-2xl font-bold">10+</p>
+                  <p className="text-2xl font-bold">12+</p>
                   <p className="text-sm opacity-90">Years Experience</p>
                 </div>
                 <div>
-                  <p className="text-2xl font-bold">IIT/NIT</p>
+                  <p className="text-2xl font-bold">Engineering Faculty at Top Institutions</p>
                   <p className="text-sm opacity-90">Qualified Faculty</p>
                 </div>
               </div>

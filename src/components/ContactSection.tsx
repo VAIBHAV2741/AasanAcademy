@@ -10,7 +10,7 @@ import {
   MessageCircle,
   Send
 } from "lucide-react";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const ContactSection = () => {
   const [formData, setFormData] = useState({
@@ -21,29 +21,33 @@ const ContactSection = () => {
     message: ""
   });
 
+  const [courses, setCourses] = useState([]);
+
+  // Fetch courses dynamically on component mount
+  useEffect(() => {
+    fetch("https://cuetapi-3.onrender.com/courses")
+      .then(res => res.json())
+      .then(data => setCourses(data))
+      .catch(() => setCourses([]));
+  }, []);
+
   const contactInfo = [
-    {
-      icon: MapPin,
-      title: "Visit Our Center",
-      details: ["123 Education Hub, Sector 18", "Noida, Uttar Pradesh 201301", "Near Metro Station"],
-      color: "from-blue-500 to-blue-600"
-    },
     {
       icon: Phone,
       title: "Call Us",
-      details: ["+91 98765 43210", "+91 98765 43211", "Mon-Sat: 9 AM - 8 PM"],
+      details: ["+91 9572503390", "+91 92057 29343", "Monday-Friday: 10:00 AM - 7:00 PM"],
       color: "from-green-500 to-green-600"
     },
     {
       icon: Mail,
       title: "Email Us",
-      details: ["info@cuetacademy.com", "admissions@cuetacademy.com", "Quick response guaranteed"],
+      details: ["rakeshismd16@gmail.com", "Quick response guaranteed"],
       color: "from-purple-500 to-purple-600"
     },
     {
       icon: Clock,
       title: "Working Hours",
-      details: ["Monday - Saturday", "9:00 AM - 8:00 PM", "Sunday: 10 AM - 5 PM"],
+      details: ["Saturday - Sunday", "10:00 AM - 5:30 PM"],
       color: "from-orange-500 to-orange-600"
     }
   ];
@@ -52,10 +56,30 @@ const ContactSection = () => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle form submission
-    console.log("Form submitted:", formData);
+    try {
+      const response = await fetch("https://cuetapi-3.onrender.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+
+      if (response.ok) {
+        alert("Your info is saved to us!");
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          course: "",
+          message: ""
+        });
+      } else {
+        alert("Failed to save your info. Please try again.");
+      }
+    } catch (error) {
+      alert("Error submitting form. Please try again.");
+    }
   };
 
   return (
@@ -67,20 +91,17 @@ const ContactSection = () => {
             <MessageCircle className="w-4 h-4" />
             <span>Get In Touch</span>
           </div>
-          
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">
-            Contact <span className="text-primary">CUET Academy</span>
+            Contact <span className="text-primary">Aasan Academy</span>
           </h2>
-          
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Ready to start your CUET preparation journey? Get in touch with us for admission details and course information
+            Ready to start your CUET CLAT Hotel Management preparation journey? Get in touch with us for admission details and course information
           </p>
         </div>
 
         <div className="grid lg:grid-cols-3 gap-12">
           {/* Contact Information */}
           <div className="lg:col-span-1 space-y-8">
-            {/* Contact Cards */}
             <div className="space-y-6">
               {contactInfo.map((info, index) => {
                 const Icon = info.icon;
@@ -92,10 +113,8 @@ const ContactSection = () => {
                       </div>
                       <div>
                         <h3 className="font-semibold text-foreground mb-2">{info.title}</h3>
-                        {info.details.map((detail, detailIndex) => (
-                          <p key={detailIndex} className="text-muted-foreground text-sm">
-                            {detail}
-                          </p>
+                        {info.details.map((detail, idx) => (
+                          <p key={idx} className="text-muted-foreground text-sm">{detail}</p>
                         ))}
                       </div>
                     </div>
@@ -104,20 +123,17 @@ const ContactSection = () => {
               })}
             </div>
 
-            {/* WhatsApp CTA */}
             <Card className="p-6 bg-gradient-to-r from-green-500 to-green-600 text-white">
               <div className="flex items-center space-x-4">
                 <MessageCircle className="w-8 h-8" />
                 <div>
                   <h3 className="font-semibold mb-1">Instant Support</h3>
                   <p className="text-sm opacity-90 mb-3">Chat with us on WhatsApp for quick responses</p>
-                  <Button 
-                    variant="outline" 
-                    size="sm" 
-                    className="bg-white text-green-600 hover:bg-gray-100 border-0"
-                  >
-                    Chat on WhatsApp
-                  </Button>
+                  <a href="https://wa.me/9572503390">
+                    <Button variant="outline" size="sm" className="bg-white text-green-600 hover:bg-gray-100 border-0">
+                      Chat on WhatsApp
+                    </Button>
+                  </a>
                 </div>
               </div>
             </Card>
@@ -128,16 +144,14 @@ const ContactSection = () => {
             {/* Contact Form */}
             <Card className="p-8">
               <div className="mb-6">
-                <h3 className="text-2xl font-bold text-foreground mb-2">Send Us a Message</h3>
+                <h3 className="text-2xl font-bold text-foreground mb-2">Send Us a Message  ( The form is under minor maintenance please directly contact on WhatsApp until then)</h3>
                 <p className="text-muted-foreground">Fill out the form below and we'll get back to you within 24 hours</p>
               </div>
 
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <label className="block text-sm font-medium text-foreground mb-2">
-                      Full Name *
-                    </label>
+                    <label className="block text-sm font-medium text-foreground mb-2">Full Name *</label>
                     <Input
                       type="text"
                       name="name"
@@ -147,11 +161,9 @@ const ContactSection = () => {
                       required
                     />
                   </div>
-                  
+
                   <div>
-                    <label className="block text-sm font-medium text-foreground mb-2">
-                      Email Address *
-                    </label>
+                    <label className="block text-sm font-medium text-foreground mb-2">Email Address *</label>
                     <Input
                       type="email"
                       name="email"
@@ -165,9 +177,7 @@ const ContactSection = () => {
 
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
-                    <label className="block text-sm font-medium text-foreground mb-2">
-                      Phone Number *
-                    </label>
+                    <label className="block text-sm font-medium text-foreground mb-2">Phone Number *</label>
                     <Input
                       type="tel"
                       name="phone"
@@ -177,35 +187,31 @@ const ContactSection = () => {
                       required
                     />
                   </div>
-                  
+
                   <div>
-                    <label className="block text-sm font-medium text-foreground mb-2">
-                      Course Interest
-                    </label>
+                    <label className="block text-sm font-medium text-foreground mb-2">Course Interest</label>
                     <select
                       name="course"
                       value={formData.course}
                       onChange={handleInputChange}
                       className="w-full px-3 py-2 border border-input rounded-md focus:outline-none focus:ring-2 focus:ring-ring bg-background"
+                      required
                     >
                       <option value="">Select a course</option>
-                      <option value="physics">Physics Complete Course</option>
-                      <option value="mathematics">Mathematics Master Class</option>
-                      <option value="chemistry">Chemistry Excellence</option>
-                      <option value="complete">Complete CUET Package</option>
+                      {courses.map((course: { id: number; name: string }) => (
+                        <option key={course.id} value={course.name}>{course.name}</option>
+                      ))}
                     </select>
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-foreground mb-2">
-                    Message
-                  </label>
+                  <label className="block text-sm font-medium text-foreground mb-2">Message</label>
                   <Textarea
                     name="message"
                     value={formData.message}
                     onChange={handleInputChange}
-                    placeholder="Tell us about your CUET preparation goals..."
+                    placeholder="Tell us about your preparation goals..."
                     rows={4}
                   />
                 </div>
@@ -223,12 +229,7 @@ const ContactSection = () => {
               <div className="aspect-video bg-muted rounded-lg flex items-center justify-center">
                 <div className="text-center">
                   <MapPin className="w-12 h-12 text-muted-foreground mx-auto mb-2" />
-                  <p className="text-muted-foreground">
-                    Interactive map will be embedded here
-                  </p>
-                  <p className="text-sm text-muted-foreground">
-                    123 Education Hub, Sector 18, Noida, UP 201301
-                  </p>
+                  <p className="text-muted-foreground">Interactive map will be embedded here</p>
                 </div>
               </div>
             </Card>

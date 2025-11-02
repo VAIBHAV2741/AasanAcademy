@@ -4,77 +4,89 @@ import { Clock, Users, BookOpen, Video, CheckCircle } from "lucide-react";
 
 const CoursesSection = () => {
   const courses = [
-    {
-      title: "Physics Complete Course",
-      description: "Comprehensive physics preparation covering all CUET syllabus topics with practical applications.",
-      duration: "6 Months",
-      batchSize: "15 Students",
-      mode: "Online + Offline",
-      price: "₹15,000",
-      features: [
-        "100+ Video Lectures",
-        "Weekly Mock Tests",
-        "Doubt Clearing Sessions",
-        "Study Material Included",
-        "Previous Year Papers"
-      ],
-      popular: false,
-      color: "from-blue-500 to-blue-600"
-    },
-    {
-      title: "Mathematics Master Class",
-      description: "Advanced mathematics coaching with problem-solving techniques and shortcut methods.",
-      duration: "6 Months",
-      batchSize: "12 Students",
-      mode: "Online + Offline",
-      price: "₹16,000",
-      features: [
-        "120+ Video Lectures",
-        "Daily Practice Sets",
-        "Personal Mentor",
-        "Formula Booklet",
-        "Revision Classes"
-      ],
-      popular: true,
-      color: "from-primary to-primary-glow"
-    },
-    {
-      title: "Chemistry Excellence",
-      description: "Complete chemistry preparation with focus on organic, inorganic, and physical chemistry.",
-      duration: "5 Months",
-      batchSize: "15 Students",
-      mode: "Online + Offline",
-      price: "₹14,000",
-      features: [
-        "90+ Video Lectures",
-        "Lab Demonstrations",
-        "Reaction Mechanisms",
-        "Memory Techniques",
-        "Quick Revision Notes"
-      ],
-      popular: false,
-      color: "from-green-500 to-green-600"
-    },
-    {
-      title: "Complete CUET Package",
-      description: "All-in-one package covering Physics, Chemistry, Mathematics with additional benefits.",
-      duration: "8 Months",
-      batchSize: "10 Students",
-      mode: "Online + Offline",
-      price: "₹35,000",
-      originalPrice: "₹45,000",
-      features: [
-        "300+ Video Lectures",
-        "All Subject Coverage",
-        "Personal Counseling",
-        "University Guidance",
-        "Scholarship Support",
-        "24/7 Doubt Support"
-      ],
-      popular: true,
-      color: "from-secondary to-purple-600"
-    }
-  ];
+  {
+    title: "Independence Day Offer Hotel Management Complete Course",
+    description:
+      "Register Before 15th August to Get a discount of ₹5,001 on the complete Hotel Management course. Grab the offer now.",
+    duration:
+      "Weekend Classes Saturday & Sunday 11-12:30 PM (IST), 1:30-3:30 PM (IST)",
+    batchSize: "150 Students",
+    mode: "Online",
+    price: "₹11,111",
+    originalPrice: "₹25,999",
+    features: [
+      "100+ Video Lectures",
+      "Weekly Mock Tests",
+      "Doubt Clearing Sessions",
+      "Study Material Included",
+      "Previous Year Papers",
+    ],
+    popular: false,
+    color: "from-blue-500 to-blue-600",
+  },
+  {
+    title: "Independence Day Offer CUET Master Class",
+    description:
+      "Register Before 15th August to Get a discount of ₹9,500 on the complete CUET course. Grab the offer now.",
+    duration:
+      "Weekend Classes Saturday & Sunday 11-12:30 PM (IST), 1:30-3:30 PM (IST)",
+    batchSize: "120 Students",
+    mode: "Online",
+    price: "₹11,111",
+    originalPrice: "₹25,999",
+    features: [
+      "120+ Video Lectures",
+      "Daily Practice Sets",
+      "Personal Mentor",
+      "Formula Booklet",
+      "Revision Classes",
+    ],
+    popular: true,
+    color: "from-primary to-primary-glow",
+  },
+  {
+    title: "Independence Day Offer CLAT Complete Course",
+    description:
+      "Register Before 15th August to Get a discount of ₹10,000 on the complete CLAT course. Grab the offer now.",
+    duration:
+      "Weekend Classes Saturday & Sunday 11-12:30 PM (IST), 1:30-3:30 PM (IST)",
+    batchSize: "100 Students",
+    mode: "Online",
+    price: "₹11,111",
+    originalPrice: "₹25,999",
+    features: [
+      "90+ Video Lectures",
+      "Lab Demonstrations",
+      "Reaction Mechanisms",
+      "Memory Techniques",
+      "Quick Revision Notes",
+    ],
+    popular: false,
+    color: "from-green-500 to-green-600",
+  },
+  {
+    title: "Independence Day Offer Complete CUET Package",
+    description:
+      "Register Before 15th August to Get a discount of ₹20,001 on the complete CUET package. Grab the offer now.",
+    duration:
+      "Weekend Classes Saturday & Sunday 11-12:30 PM (IST), 1:30-3:30 PM (IST)",
+    batchSize: "100 Students",
+    mode: "Online",
+    price: "₹11,111",
+    originalPrice: "₹25,999",
+    features: [
+      "300+ Video Lectures",
+      "All Subject Coverage",
+      "Personal Counseling",
+      "University Guidance",
+      "Scholarship Support",
+      "24/7 Doubt Support",
+    ],
+    popular: true,
+    color: "from-secondary to-purple-600",
+  },
+];
+
 
   return (
     <section id="courses" className="py-20 bg-accent/30">
@@ -87,11 +99,11 @@ const CoursesSection = () => {
           </div>
           
           <h2 className="text-3xl md:text-4xl font-bold text-foreground">
-            Choose Your Path to <span className="text-primary">CUET Success</span>
+            Choose Your Path to <span className="text-primary">CUET CLAT and Hotel Management Success</span>
           </h2>
           
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Comprehensive courses designed by experts to help you excel in CUET entrance examination
+          <p className="text-2xl text-muted-foreground max-w-2xl mx-auto">
+            Comprehensive courses designed by experts to help you excel in CUET CLAT and Hotel Management entrance examinations
           </p>
         </div>
 
@@ -163,12 +175,12 @@ const CoursesSection = () => {
                     )}
                   </div>
                   
-                  <Button 
+                  {/* <Button 
                     variant={course.popular ? "hero" : "outline"} 
                     className="w-full"
                   >
                     Enroll Now
-                  </Button>
+                  </Button> */}
                 </div>
               </div>
             </div>
@@ -177,9 +189,14 @@ const CoursesSection = () => {
 
         {/* Bottom CTA */}
         <div className="text-center mt-12">
-          <p className="text-muted-foreground mb-4">Need help choosing the right course?</p>
-          <Button variant="cta" size="lg">
-            Get Free Counseling
+          <p className="text-muted-foreground mb-4 text-3xl">Register your slot right here !!</p>
+         <a href="https://wa.me/9572503390" > <Button variant="cta" size="lg">
+           Register Now
+          </Button>
+          </a>
+         
+          <Button className="ml-5" onClick={() => {alert(" Please Select I need a Demo in the Contact Us Section Before Submitting")}} variant="cta" size="lg">
+          Book a Demo
           </Button>
         </div>
       </div>

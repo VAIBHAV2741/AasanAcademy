@@ -1,47 +1,47 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Star, Quote, Trophy, Users } from "lucide-react";
-import studentSuccessImage from "@/assets/student-success.jpg";
+// import studentSuccessImage from "@/assets/student-success.jpg";
 
 const SuccessSection = () => {
   const testimonials = [
     {
-      name: "Priya Sharma",
-      rank: "AIR 45",
+      name: "Manas Mayank",
+    
       university: "Delhi University",
       course: "B.Sc Physics",
-      image: studentSuccessImage,
-      testimonial: "CUET Academy's comprehensive approach and expert faculty helped me achieve my dream rank. The mock tests and doubt clearing sessions were incredibly helpful.",
+      image: "Manas.jpg",
+      testimonial: "Aasan Academys comprehensive approach and expert faculty helped me achieve my dream rank. The mock tests and doubt clearing sessions were incredibly helpful.",
       rating: 5,
       batch: "2024"
     },
     {
-      name: "Arjun Patel",
-      rank: "AIR 112",
-      university: "BHU Varanasi",
-      course: "B.Tech Computer Science",
-      image: studentSuccessImage,
+      name: "Pallavi Priya",
+      
+      university: "Baba Saheb Ambedkar University",
+      course: "Masters of Bussiness Administration",
+      image: "Pallavi.jpg",
       testimonial: "The structured course material and personalized attention from teachers made all the difference. I'm grateful for their support throughout my preparation.",
       rating: 5,
       batch: "2024"
     },
     {
-      name: "Sneha Gupta",
-      rank: "AIR 78",
-      university: "Jamia Millia Islamia",
-      course: "B.A English",
-      image: studentSuccessImage,
+      name: "Harsh Singh",
+     
+      university: "Delhi University Hansraj College",
+      course: "B.Sc Physics",
+      image: "Harsh.jpg",
       testimonial: "Outstanding coaching with excellent study materials. The faculty's dedication and the regular tests helped me stay on track and achieve my goals.",
       rating: 5,
       batch: "2023"
     },
     {
       name: "Rahul Kumar",
-      rank: "AIR 203",
+      
       university: "Aligarh Muslim University",
       course: "B.Sc Mathematics",
-      image: studentSuccessImage,
-      testimonial: "CUET Academy's teaching methodology is exceptional. They focus on conceptual clarity and provide ample practice which helped me crack CUET with confidence.",
+      image: "Rahul.png",
+      testimonial: "Aasan Academy's teaching methodology is exceptional. They focus on conceptual clarity and provide ample practice which helped me crack CUET with confidence.",
       rating: 5,
       batch: "2023"
     }
@@ -67,8 +67,8 @@ const SuccessSection = () => {
             Our Students' <span className="text-primary">Achievements</span>
           </h2>
           
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Celebrating the success of our students who achieved top ranks in CUET and secured admissions in premier universities
+          <p className="text-2xl text-muted-foreground max-w-2xl mx-auto">
+            Celebrating the success of our students who achieved top ranks in CUET, CLAT, Hotel Management and secured admissions in premier universities
           </p>
         </div>
 
@@ -110,9 +110,7 @@ const SuccessSection = () => {
                   />
                   <div>
                     <h4 className="font-semibold text-foreground">{testimonial.name}</h4>
-                    <Badge variant="secondary" className="text-xs">
-                      {testimonial.rank}
-                    </Badge>
+                    
                   </div>
                 </div>
 

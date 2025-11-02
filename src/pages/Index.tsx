@@ -6,6 +6,7 @@ import SuccessSection from "@/components/SuccessSection";
 import WhyChooseSection from "@/components/WhyChooseSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
+import OfflineCenters from "@/components/OfflineCenters";
 
 const Index = () => {
   return (
@@ -17,6 +18,7 @@ const Index = () => {
         <CoursesSection />
         <SuccessSection />
         <WhyChooseSection />
+     <OfflineCenters/>
         <ContactSection />
       </main>
       <Footer />

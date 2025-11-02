@@ -19,16 +19,16 @@ const Footer = () => {
   ];
 
   const courses = [
-    { name: "Physics Complete Course", href: "#courses" },
-    { name: "Mathematics Master Class", href: "#courses" },
-    { name: "Chemistry Excellence", href: "#courses" },
+    { name: "Hotel Management Complete Course", href: "#courses" },
+    { name: "Independence Day Special", href: "#courses" },
+    { name: "CLAT Complete Course", href: "#courses" },
     { name: "Complete CUET Package", href: "#courses" },
   ];
 
   const socialLinks = [
     { icon: Facebook, href: "#", color: "hover:text-blue-600" },
     { icon: Twitter, href: "#", color: "hover:text-blue-400" },
-    { icon: Instagram, href: "#", color: "hover:text-pink-600" },
+    { icon: Instagram, href: "https://www.instagram.com/cuet_wizard27?igsh=a3lnZmFtd2UwdTJ3", color: "hover:text-pink-600" },
     { icon: Youtube, href: "#", color: "hover:text-red-600" },
   ];
 
@@ -44,14 +44,14 @@ const Footer = () => {
                 <span className="text-white font-bold text-lg">C</span>
               </div>
               <div>
-                <h3 className="text-xl font-bold">CUET Academy</h3>
+                <h3 className="text-xl font-bold">Aasan Academy</h3>
                 <p className="text-sm text-gray-300">Excellence in Education</p>
               </div>
             </div>
             
             <p className="text-gray-300 leading-relaxed">
               Empowering students to achieve their academic dreams through expert guidance, 
-              innovative teaching methods, and comprehensive CUET preparation programs.
+              innovative teaching methods, and comprehensive CUET, CLAT, and Hotel Management preparation programs.
             </p>
 
             {/* Social Links */}
@@ -114,24 +114,24 @@ const Footer = () => {
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-primary mt-1 flex-shrink-0" />
                 <div>
-                  <p className="text-gray-300">123 Education Hub, Sector 18</p>
-                  <p className="text-gray-300">Noida, Uttar Pradesh 201301</p>
+                  <p className="text-gray-300">Uttar Pradesh Kanpur</p>
+                  {/* <p className="text-gray-300">Noida, Uttar Pradesh 201301</p> */}
                 </div>
               </div>
               
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
                 <div>
-                  <p className="text-gray-300">+91 98765 43210</p>
-                  <p className="text-gray-300">+91 98765 43211</p>
+                  <p className="text-gray-300">+91 9572503390</p>
+                  <p className="text-gray-300">+91 9205729343</p>
                 </div>
               </div>
               
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0" />
                 <div>
-                  <p className="text-gray-300">info@cuetacademy.com</p>
-                  <p className="text-gray-300">admissions@cuetacademy.com</p>
+                  <p className="text-gray-300">rakeshismd16@gmail.com</p>
+                  {/* <p className="text-gray-300">admissions@cuetacademy.com</p> */}
                 </div>
               </div>
             </div>
@@ -142,7 +142,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-300 text-sm">
-              <p>&copy; 2024 CUET Academy. All rights reserved.</p>
+              <p>&copy; 2025 Aasan Academy  All rights reserved.</p>
             </div>
             
             <div className="flex flex-wrap items-center space-x-6 text-sm text-gray-300">
@@ -157,15 +157,25 @@ const Footer = () => {
         {/* SEO Keywords Section */}
         <div className="border-t border-gray-800 mt-8 pt-8">
           <div className="text-center text-xs text-gray-400">
+            {/* SEO Keywords Section */}
+<div className="border-t border-gray-800 mt-8 pt-8">
+  <div className="text-center text-xs text-gray-400">
+    <p className="mb-2">
+      <strong>Keywords:</strong>{' '}
+      CUET Coaching in India | Top CUET Institute | Best CUET Preparation | CUET Physics Coaching | CUET Mathematics Classes | CUET Chemistry Preparation | CUET Mock Tests | University Entrance Coaching | Delhi University Admission | CUET Online Classes | Best CUET Academy | CUET Success Stories | CLAT Coaching in India | Top CLAT Institute | CLAT Preparation Classes | CLAT Online Coaching | CLAT Mock Tests | Best CLAT Academy | CLAT Success Stories | Hotel Management Coaching | NCHMCT JEE Preparation | Best Hotel Management Institute | Hotel Management Entrance Mock Tests | Top Hotel Management Coaching in India
+    </p>
+    <p>
+      Serving areas: Uttar Pradesh, Delhi NCR, and students across India through online programs.
+    </p>
+  </div>
+</div>
             <p className="mb-2">
-              <strong>Keywords:</strong> CUET Coaching in India | Top CUET Institute | Best CUET Preparation | 
-              CUET Physics Coaching | CUET Mathematics Classes | CUET Chemistry Preparation | 
-              CUET Mock Tests | University Entrance Coaching | Delhi University Admission | 
-              CUET Online Classes | Best CUET Academy | CUET Success Stories
+              <strong>Keywords:</strong> CUET Coaching in India | Top CUET Institute | Best CUET Preparation | CUET Physics Coaching | CUET Mathematics Classes | CUET Chemistry Preparation | CUET Mock Tests | University Entrance Coaching | Delhi University Admission | CUET Online Classes | Best CUET Academy | CUET Success Stories | CLAT Coaching in India | Top CLAT Institute | CLAT Preparation Classes | CLAT Online Coaching | CLAT Mock Tests | Best CLAT Academy | CLAT Success Stories | Hotel Management Coaching | NCHMCT JEE Preparation | Best Hotel Management Institute | Hotel Management Entrance Mock Tests
             </p>
-            <p>
-              Serving areas: Delhi NCR, Noida, Gurgaon, Faridabad, Ghaziabad, Greater Noida, 
+            Serving areas: Uttar Pradesh, Delhi NCR, and students across India through online programs 
               and students across India through online programs
+            <p>
+              
             </p>
           </div>
         </div>

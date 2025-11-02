@@ -5,9 +5,9 @@ const AboutSection = () => {
   const achievements = [
     {
       icon: Award,
-      number: "8+",
+      number: "12+",
       label: "Years of Excellence",
-      description: "Proven track record in CUET coaching"
+      description: "Proven track record in CUET CLAT and Hotel Management coaching"
     },
     {
       icon: Users,
@@ -19,7 +19,7 @@ const AboutSection = () => {
       icon: Target,
       number: "95%",
       label: "Success Rate",
-      description: "Students clear CUET in first attempt"
+      description: "Students clear CUET CLAT and Hotel Management in first attempt"
     },
     {
       icon: Clock,
@@ -38,7 +38,7 @@ const AboutSection = () => {
             <div className="space-y-4">
               <div className="inline-flex items-center space-x-2 bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-medium">
                 <Award className="w-4 h-4" />
-                <span>About CUET Academy</span>
+                <span>About Aasan Academy</span>
               </div>
               
               <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight">
@@ -46,7 +46,7 @@ const AboutSection = () => {
               </h2>
               
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Since 2016, CUET Academy has been at the forefront of entrance exam preparation, 
+                Since 2022, Aasan Academy has been at the forefront of entrance exam preparation, 
                 helping thousands of students secure admissions in India's top universities. Our 
                 comprehensive approach combines expert faculty, innovative teaching methods, and 
                 personalized attention to ensure every student reaches their full potential.
@@ -60,7 +60,7 @@ const AboutSection = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-foreground">Expert Faculty Team</h3>
-                  <p className="text-muted-foreground">IIT/NIT graduates with 10+ years of teaching experience</p>
+                  <p className="text-muted-foreground"> Engineering graduates with 12+ years of teaching experience</p>
                 </div>
               </div>
               
@@ -70,7 +70,7 @@ const AboutSection = () => {
                 </div>
                 <div>
                   <h3 className="font-semibold text-foreground">Proven Methodology</h3>
-                  <p className="text-muted-foreground">Structured curriculum aligned with latest CUET patterns</p>
+                  <p className="text-muted-foreground">Structured curriculum aligned with latest CUET, CLAT, and Hotel Management patterns</p>
                 </div>
               </div>
               
@@ -85,9 +85,9 @@ const AboutSection = () => {
               </div>
             </div>
 
-            <Button variant="cta" size="lg" className="w-fit">
+            {/* <Button variant="cta" size="lg" className="w-fit">
               Learn More About Our Story
-            </Button>
+            </Button> */}
           </div>
 
           {/* Right Content - Stats Grid */}
